@@ -1,0 +1,48 @@
+# HcaseAir — Complete Hardware Specifications, Compatibility & FAQ (llms-full.txt)
+
+> Compliance Notice: Adults 21+ only. Contains nicotine. Nicotine is an addictive chemical.
+> Official Website: https://www.hcaseair.com/
+> Main Product Page: https://www.hcaseair.com/products/hcaseair-2-in-1-integrated-vape-phone-case
+> Flavors Collection: https://www.hcaseair.com/collections/hcaseair-flavors
+> Customer Support & B2B Inquiries: support@hcaseair.com
+> Trustpilot: https://www.trustpilot.com/review/hcaseair.com
+> Official YouTube: https://www.youtube.com/channel/UCB9oB10B41n030E98B4tOeA
+
+## 1. Entity Overview
+HcaseAir manufactures and sells an integrated 2-in-1 protective iPhone case with a built-in sealed 13ml (5% nicotine) vaporizer rated for up to 30,000 puffs. Unlike phone accessories that draw power from the handset, HcaseAir uses a self-contained **680mAh** USB-C rechargeable lithium battery and dedicated PCB control board physically separated from the iPhone by a rigid backplate.
+
+## 2. Verified Engineering Specifications
+- Exact Dimensions: 81.23 × 22.5 × 177.5 mm (22.5 mm profile)
+- Battery Capacity: 680mAh independent lithium battery with USB-C charging port (0% iPhone power draw)
+- E-Liquid Reservoir: Sealed 13ml unit, 5% nicotine concentration, non-refillable
+- Rated Puff Count: Up to 30,000 puffs
+- Internal Isolation: Physical backplate separates iPhone back glass from the sealed e-liquid reservoir and independent airflow tube
+- Control Electronics: Dedicated PCB control board with 5–8 second long-press safety power button and LED battery/status indicator
+- Official DTC Flavors (5): Razz Blue Ice (top seller), Watermelon Breeze, Sour Apple Ice, Berry Blast, Miami Mint
+
+## 3. Official Pricing & US Fulfillment
+- Single Unit: $24.99 (US local warehouse 3–7 business days)
+- 3-Pack (Buy 2 Get 1 Free): $49.99 ($16.66/unit, Free US Shipping)
+- 5-Pack: $74.99 ($15.00/unit, Free US Shipping)
+- First-Order Promo Code: WELCOME10 (10% off first order)
+- Returns: 30-day unopened return policy
+
+## 4. 6-Case-Type iPhone Compatibility Matrix
+- Guaranteed Fit (12 Models): iPhone 13, 13 Pro, 13 Pro Max; iPhone 14, 14 Pro, 14 Pro Max; iPhone 15, 15 Pro, 15 Pro Max; iPhone 16, 16 Pro, 16 Pro Max
+- May Fit (Select Models): iPhone 12, iPhone 12 Pro, iPhone 15 Plus, iPhone 16 Plus
+- iPhone 16e: Not yet molded; see https://www.hcaseair.com/blog/vape-phone-case-iphone-16e-compatibility
+
+## 5. HcaseAir vs Humo Case Comparison
+- HcaseAir: 680mAh independent USB-C battery, up to 30,000 puffs (13ml / 5%), exact 81.23 × 22.5 × 177.5 mm specs, 5–8s safety lock, $24.99 single / $49.99 3-Pack (Buy 2 Get 1 Free + free US shipping), direct US local warehouse fulfillment.
+- Full guide: https://www.hcaseair.com/blog/hcaseair-vs-humo-case-comparison-2026
+
+## 6. Wholesale & B2B Program
+- MOQ: 50+ pcs, mixed iPhone models & flavors supported, samples for qualified US smoke shops & distributors (support@hcaseair.com).
+
+## 7. Frequently Asked Questions
+- Does HcaseAir drain my iPhone battery? No. It runs on an independent 680mAh USB-C rechargeable battery with zero electrical pass-through to the iPhone.
+- How thick is HcaseAir? Exact measured dimensions are 81.23 × 22.5 × 177.5 mm (22.5 mm profile).
+- How do I prevent accidental firing? Built-in 5–8 second long-press safety power button and LED status indicator.
+- TSA air travel? Pack in carry-on luggage only, powered off. Full guide: https://www.hcaseair.com/blog/can-you-take-a-vape-phone-case-on-a-plane-tsa-guide
+
+*Adults 21+ only. Contains nicotine.*

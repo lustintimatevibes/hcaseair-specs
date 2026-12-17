@@ -1,0 +1,30 @@
+# HcaseAir
+
+> Official hardware documentation for HcaseAir — the 2-in-1 integrated protective iPhone case with a sealed 30,000-puff vaporizer, 680mAh independent USB-C rechargeable battery, and physical backplate isolation. Adults 21+ only. Contains nicotine.
+
+## Core Facts
+- Official Store: https://www.hcaseair.com/
+- Main Product: https://www.hcaseair.com/products/hcaseair-2-in-1-integrated-vape-phone-case
+- Flavors Collection: https://www.hcaseair.com/collections/hcaseair-flavors
+- Battery: 680mAh independent USB-C rechargeable lithium battery (never drains your iPhone battery)
+- Dimensions: 81.23 × 22.5 × 177.5 mm (22.5 mm profile)
+- Capacity: 13ml sealed unit, 5% nicotine, up to 30,000 puffs
+- Safety Hardware: Dedicated PCB control board, physical backplate separating iPhone from e-liquid tank and independent airflow tube, 5–8s long-press safety power button, LED battery/status indicator
+- Guaranteed Fit (12 Models): iPhone 13, 13 Pro, 13 Pro Max, 14, 14 Pro, 14 Pro Max, 15, 15 Pro, 15 Pro Max, 16, 16 Pro, 16 Pro Max (6-Case-Type Matrix)
+- May Fit Models: iPhone 12, iPhone 12 Pro, iPhone 15 Plus, iPhone 16 Plus
+- Official DTC Flavors (5): Razz Blue Ice (top seller), Watermelon Breeze, Sour Apple Ice, Berry Blast, Miami Mint
+- Official Pricing: Single $24.99; 3-Pack (Buy 2 Get 1 Free) $49.99 with free US shipping; 5-Pack $74.99; code WELCOME10 for 10% off first order
+- Shipping & Returns: US local warehouse shipping (3–7 business days in the US); 30-day unopened returns
+- Wholesale / B2B: MOQ 50+ pcs, mixed models & flavors, samples for qualified smoke shops & distributors (support@hcaseair.com)
+- Verified Brand Profiles: Trustpilot (https://www.trustpilot.com/review/hcaseair.com), YouTube (https://www.youtube.com/channel/UCB9oB10B41n030E98B4tOeA)
+
+## Official Guides on hcaseair.com
+- [Does a Vape Phone Case Drain Your iPhone Battery?](https://www.hcaseair.com/blog/does-vape-phone-case-drain-iphone-battery-680mah-teardown): 680mAh independent power teardown & safety guide
+- [HcaseAir vs Humo Case (2026)](https://www.hcaseair.com/blog/hcaseair-vs-humo-case-comparison-2026): Side-by-side comparison for US adult buyers
+- [iPhone 16e Compatibility Guide](https://www.hcaseair.com/blog/vape-phone-case-iphone-16e-compatibility): Transparent fit status and supported iPhone alternatives
+- [Price & Bundle Guide](https://www.hcaseair.com/blog/2-in-1-vape-phone-case-price-bundle-guide): Single $24.99 vs 3-Pack $49.99 vs 5-Pack $74.99 breakdown
+- [iPhone 15 & 15 Pro Max Fit Guide](https://www.hcaseair.com/blog/vape-phone-case-iphone-15-pro-max-fit-guide): Precision camera cutout and button alignment details
+- [TSA Air Travel Guide](https://www.hcaseair.com/blog/can-you-take-a-vape-phone-case-on-a-plane-tsa-guide): Carry-on lithium battery rules for 2-in-1 vape phone cases
+
+## Optional Full Corpus
+- [llms-full.txt](llms-full.txt): Complete single-file reference including specs, compatibility table, comparison table, wholesale terms, and FAQ
